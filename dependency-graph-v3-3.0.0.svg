@@ -1,6 +1,3 @@
-Viz.js — Graphviz in your browser. Read more at the GitHub repository.
-
-Engine:   Format:     Show raw output
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
